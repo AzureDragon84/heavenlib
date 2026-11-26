@@ -1,0 +1,1551 @@
+[
+  {
+    "source": "69shuba.py:sixnineshu",
+    "file": "sources/zh/69shuba.py",
+    "class": "sixnineshu",
+    "base_url": "https://www.69shuba.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://www.69shuba.com/book/90460.htm",
+      "https://www.69shuba.com/book/90438.htm",
+      "https://www.69shuba.com/book/90488.htm",
+      "https://www.69shuba.com/book/90509.htm",
+      "https://www.69shuba.com/book/90411.htm",
+      "https://www.69shuba.com/book/90427.htm",
+      "https://www.69shuba.com/book/90474.htm",
+      "https://www.69shuba.com/book/90461.htm"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.69shuba.com/book/90460.htm"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.69shuba.com/book/90460.htm",
+    "title": "火影:人在木叶,我叫漩涡面麻",
+    "author": "豆腐脑要吃辣",
+    "chapters": 396,
+    "volumes": 4,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "第1章 重生木叶,但叫漩涡面麻",
+      "第2章 我分不清!我真的分不清啊!",
+      "第3章 小小九尾",
+      "第4章 锅影大人不介意多几口锅",
+      "第5章 云隐特使绑架雏田",
+      "第6章 神秘人袭村"
+    ],
+    "last_titles": [
+      "第391章 宇智波佐助你太令人失望了",
+      "第392章 修罗的真实身份是",
+      "第393章 中忍考试的第一天"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 1.1
+  },
+  {
+    "source": "allnovelfull.py:AllNovelFullCrawler",
+    "file": "sources/en/a/allnovelfull.py",
+    "class": "AllNovelFullCrawler",
+    "base_url": "https://allnovelfull.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [],
+    "discovery": "homepage",
+    "tried": [
+      "https://novgo.net/falling-in-love-to-escape-the-original-book-plot-bl.html"
+    ],
+    "status": "ok",
+    "novel_url": "https://novgo.net/falling-in-love-to-escape-the-original-book-plot-bl.html",
+    "title": "Falling In Love To Escape The Original Book Plot [Bl] - Novgo.Net",
+    "author": "",
+    "chapters": 609,
+    "volumes": 7,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Chapter 1: Meeting",
+      "Chapter 2: Alchemist",
+      "Chapter 3: Red Pearl Space",
+      "Chapter 4: Brave Step",
+      "Chapter 5: The Birth Of A Wife Slave",
+      "Chapter 6: Is Our Family Poor?"
+    ],
+    "last_titles": [
+      "Chapter 607: Conspiracy 3",
+      "Chapter 608: Legacy Realm",
+      "Chapter 609: Suzhou City 1"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 8.8
+  },
+  {
+    "source": "babelnovel.py:BabelNovelCrawler",
+    "file": "sources/en/b/babelnovel.py",
+    "class": "BabelNovelCrawler",
+    "base_url": "https://babelnovel.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://babelnovel.com/books/cold-showers",
+      "https://babelnovel.com/books/the-alpha-king-s-hated-slave",
+      "https://babelnovel.com/books/cinderella-and-her-beautiful-octuplets",
+      "https://babelnovel.com/books/glamorous-after-divorce-ceo-s-ex-wife-is-a-famous-surgeon",
+      "https://babelnovel.com/books/fall-for-me-my-billionaire-husband",
+      "https://babelnovel.com/books/bound-by-her-bump",
+      "https://babelnovel.com/books/betrayed-by-the-billionaire",
+      "https://babelnovel.com/books/her-little-white-lies-bad-boy-billionaires-2"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://babelnovel.com/books/cold-showers"
+    ],
+    "status": "ok",
+    "novel_url": "https://babelnovel.com/books/cold-showers",
+    "title": "Cold Showers",
+    "author": "Symplyayisha",
+    "chapters": 5,
+    "volumes": 1,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "last_titles": [
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 5.9
+  },
+  {
+    "source": "bednovel.py:BednovelCrawler",
+    "file": "sources/en/b/bednovel.py",
+    "class": "BednovelCrawler",
+    "base_url": "https://bednovel.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://bednovel.com/sort/latest-novel",
+      "https://bednovel.com/sort/latest-release-novel",
+      "https://bednovel.com/sort/completed-novel",
+      "https://bednovel.com/bednovel/naruto-world-tenseigan-30553",
+      "https://bednovel.com/bednovel/myriad-heavens-rise-of-the-rune-god-43701",
+      "https://bednovel.com/bednovel/sss-awakening-starting-with-three-divine-skills-as-a-demigod-41234",
+      "https://bednovel.com/bednovel/the-mages-5-fated-alphas-bl-83803",
+      "https://bednovel.com/bednovel/the-omniscient-villains-perspective-24631"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://bednovel.com/sort/latest-novel",
+      "https://bednovel.com/sort/latest-release-novel",
+      "https://bednovel.com/sort/completed-novel",
+      "https://bednovel.com/bednovel/naruto-world-tenseigan-30553"
+    ],
+    "status": "ok",
+    "novel_url": "https://bednovel.com/bednovel/naruto-world-tenseigan-30553",
+    "title": "Naruto World: Tenseigan",
+    "author": "",
+    "chapters": 40,
+    "volumes": 1,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Chapter 1: The Dark Laboratory",
+      "Chapter 2: Special Genes",
+      "Chapter 3: The Defection Turmoil",
+      "Chapter 4: Leaving The Village",
+      "Chapter 5: Tenseigan",
+      "Chapter 6: Trap"
+    ],
+    "last_titles": [
+      "Chapter 38: The Deal",
+      "Chapter 39: Interception",
+      "Chapter 40: Secret"
+    ],
+    "sample_generic": [],
+    "errors": [
+      "read(https://bednovel.com/sort/latest-novel): LNException: Novel title is missing",
+      "read(https://bednovel.com/sort/latest-release-novel): LNException: Novel title is missing",
+      "read(https://bednovel.com/sort/completed-novel): LNException: Novel title is missing"
+    ],
+    "elapsed": 3.2
+  },
+  {
+    "source": "chereads.py:ChereadsCrawler",
+    "file": "sources/en/c/chereads.py",
+    "class": "ChereadsCrawler",
+    "base_url": "https://www.chereads.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://www.chereads.com/cdn-cgi/l/email-protection#9ffcf7faedfafefbecb1f0f9f9f6fcf6fef3dff8f2fef6f3b1fcf0f2",
+      "https://www.chereads.com/novel/22865375706914505",
+      "https://www.chereads.com/novel/23342220105966805",
+      "https://www.chereads.com/novel/23221036805403605",
+      "https://www.chereads.com/novel/19100202406400905",
+      "https://www.chereads.com/novel/11806267105539605",
+      "https://www.chereads.com/novel/23752431305829805",
+      "https://www.chereads.com/novel/23162850006423905"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.chereads.com/cdn-cgi/l/email-protection#9ffcf7faedfafefbecb1f0f9f9f6fcf6fef3dff8f2fef6f3b1fcf0f2",
+      "https://www.chereads.com/novel/22865375706914505"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.chereads.com/novel/22865375706914505",
+    "title": "After Being Reborn, I Tortured The Vicious Sister-In-Law",
+    "author": "Acee",
+    "chapters": 40,
+    "volumes": 1,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Came Back With A Curse",
+      "Get Out Of Here",
+      "Change Yourself",
+      "Strange Incident",
+      "Was Just Beginning To Shine",
+      "Was About To Die From Anger"
+    ],
+    "last_titles": [
+      "Must Survive",
+      "Failed. She Was Finished",
+      "Wei Ting Was Late"
+    ],
+    "sample_generic": [],
+    "errors": [
+      "read(https://www.chereads.com/cdn-cgi/l/email-protection#9ffcf7faedfafefbecb1f0f9f9f6fcf6fef3dff8f2fef6f3b1fcf0f2): HTTPError: 404 Client Error:  for url: https://www.chereads.com/cdn-cgi/l/email-protection#9ffcf7faedfafefbecb1f0f9f9f6fcf6fef3dff8f2fef6f3b1fcf0f2"
+    ],
+    "elapsed": 2.1
+  },
+  {
+    "source": "daotranslate.py:DaoTranslateCrawler",
+    "file": "sources/en/d/daotranslate.py",
+    "class": "DaoTranslateCrawler",
+    "base_url": "https://daotranslate.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [],
+    "tried": [],
+    "status": "no_novel",
+    "error": "home: Exhausted: L9 Managed JavaScript challenge for https://daotranslate.com/: L9 Managed JavaScript challenge is beyond every configured tier (direct is the strongest). Configure a browser solver. [stop: L9 Managed JavaScript challenge is beyond every configured tier (direct is the strongest). Configure a browser solver.]",
+    "errors": [
+      "home: Exhausted: L9 Managed JavaScript challenge for https://daotranslate.com/: L9 Managed JavaScript challenge is beyond every configured tier (direct is the strongest). Configure a browser solver. [stop: L9 Managed JavaScript challenge is beyond every configured tier (direct is the strongest). Configure a browser solver.]"
+    ],
+    "elapsed": 1.2
+  },
+  {
+    "source": "ddxsss.py:DdxSss",
+    "file": "sources/zh/ddxsss.py",
+    "class": "DdxSss",
+    "base_url": "https://www.ddtxt8.cc/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://www.ddtxt8.cc/book/6728",
+      "https://www.ddtxt8.cc/book/98217",
+      "https://www.ddtxt8.cc/book/145028",
+      "https://www.ddtxt8.cc/book/137981",
+      "https://www.ddtxt8.cc/book/148253",
+      "https://www.ddtxt8.cc/book/138912",
+      "https://www.ddtxt8.cc/book/146921",
+      "https://www.ddtxt8.cc/book/146354"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.ddtxt8.cc/book/2521/"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.ddtxt8.cc/book/2521/",
+    "title": "万古帝婿",
+    "author": "",
+    "chapters": 3713,
+    "volumes": 38,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "第1章 万古帝魂,一夕归来",
+      "第2章 区区王侯,丢人现眼",
+      "第3章 一体双魄,药师俯首",
+      "第4章 夜玄出手,幼薇苏醒",
+      "第5章 罗天圣地?土鸡瓦狗",
+      "第6章 检测体魄,异象震天!"
+    ],
+    "last_titles": [
+      "第三千七百一十章 一念化凡",
+      "第三千七百一十一章 上不封顶",
+      "第三千七百一十二章 我叫夜玄,再会了"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 5.5
+  },
+  {
+    "source": "dobytranslations.py:Dobytranslations",
+    "file": "sources/en/d/dobytranslations.py",
+    "class": "Dobytranslations",
+    "base_url": "https://dobytranslations.com/",
+    "language": "",
+    "can_search": true,
+    "search_query": "reincarnation",
+    "discovery": "search",
+    "tried": [],
+    "status": "ok",
+    "novel_url": "https://dobytranslations.com/series/this-loli-was-once-the-strongest-reincarnator-in-the-reincarnation-space",
+    "title": "This Loli Was Once The Strongest Reincarnator In The Reincarnation Space",
+    "author": "",
+    "chapters": 684,
+    "volumes": 7,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Chapter 1: A Loli-Sized High School Student",
+      "Chapter 157: Freedom",
+      "C20Chapter 682: Hanaame Wants Ruri-Desu (Grand Finale)",
+      "C14Chapter 681: The World Knows The Ruri God",
+      "C36Chapter 680: The Devil Lord And Ruri",
+      "C18Chapter 679: An Unsettled Night"
+    ],
+    "last_titles": [
+      "Chapter 3: Will The Ghost Hurt People?",
+      "Chapter 2: Campus Legend",
+      "Chapter 1: A Loli-Sized High School Student"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 3.5
+  },
+  {
+    "source": "fanmtl.py:FanMTLCrawler",
+    "file": "sources/en/f/fanmtl.py",
+    "class": "FanMTLCrawler",
+    "base_url": "https://www.fanmtl.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://www.fanmtl.com/novel/ke383028.html",
+      "https://www.fanmtl.com/novel/lord-more-children-more-blessings-build-a-family-of-gods.html",
+      "https://www.fanmtl.com/novel/i-can-copy-talents.html",
+      "https://www.fanmtl.com/novel/6946332.html",
+      "https://www.fanmtl.com/novel/re-evolution-online.html",
+      "https://www.fanmtl.com/novel/people-in-hokage-married-kushina-son-naruto.html",
+      "https://www.fanmtl.com/novel/qb6870.html",
+      "https://www.fanmtl.com/novel/qb6868.html"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.fanmtl.com/novel/ke383028.html"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.fanmtl.com/novel/ke383028.html",
+    "title": "Pirates: Building A Pirate Family.",
+    "author": "君醉梦心",
+    "chapters": 1942,
+    "volumes": 20,
+    "generic_count": 63,
+    "generic_ratio": 0.032,
+    "first_titles": [
+      "Chapter 1 Rockefeller Charlotte",
+      "Chapter 2 The Wild Wolf Gang",
+      "Chapter 3 The First Battle",
+      "Chapter 4 Future Prediction And Mind Reading",
+      "Chapter 5 The Form Of The Sea",
+      "Chapter 6 Domineering And Domineering"
+    ],
+    "last_titles": [
+      "Chapter 1964 World Recruiting (Part 2)",
+      "Chapter 1965 The Great Global Recruitment (Part 2)",
+      "Chapter 1966 The Mist Of The North Sea (Part 1)"
+    ],
+    "sample_generic": [
+      "Chapter 7",
+      "Chapter 13",
+      "Chapter 14",
+      "Chapter 18",
+      "Chapter 31"
+    ],
+    "errors": [],
+    "elapsed": 11.8
+  },
+  {
+    "source": "fenrirealm.py:FenriRealm",
+    "file": "sources/en/f/fenrirealm.py",
+    "class": "FenriRealm",
+    "base_url": "https://fenrirealm.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://fenrirealm.com/series/the-yellow-haired-villain-in-the-female-main-character-s-novel-wants-happiness",
+      "https://fenrirealm.com/series/martial-saint-of-the-dharma-ending-age-i-gain-ten-years-of-cultivation-every-day",
+      "https://fenrirealm.com/series/roleplaying-a-beautiful-strong-and-tragic-alter-ego-i-made-the-manga-readers-cry",
+      "https://fenrirealm.com/series/spoiling-my-son-makes-me-stronger-three-great-emperors-from-one-family",
+      "https://fenrirealm.com/series/advent-of-the-demon-king",
+      "https://fenrirealm.com/series/wasn-t-this-supposed-to-be-western-fantasy-what-s-with-all-this-script-acting",
+      "https://fenrirealm.com/series/why-did-the-demon-i-summoned-turn-out-to-be-the-school-belle",
+      "https://fenrirealm.com/series/anomaly"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://fenrirealm.com/series/the-yellow-haired-villain-in-the-female-main-character-s-novel-wants-happiness"
+    ],
+    "status": "ok",
+    "novel_url": "https://fenrirealm.com/series/the-yellow-haired-villain-in-the-female-main-character-s-novel-wants-happiness",
+    "title": "The Yellow-Haired Villain In The Female Main Character'S Novel Wants Happiness",
+    "author": "Akazatl",
+    "chapters": 210,
+    "volumes": 3,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Chapter 1 - Chapter 1",
+      "Chapter 2 - Chapter 2",
+      "Chapter 3 - Chapter 3",
+      "Chapter 4 - Chapter 4",
+      "Chapter 5 - Chapter 5",
+      "Chapter 6 - Chapter 6"
+    ],
+    "last_titles": [
+      "Chapter 208 - Chapter 208",
+      "Chapter 209 - Chapter 209",
+      "Chapter 210 - Chapter 210"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 2.3
+  },
+  {
+    "source": "freewebnovel.py:FreewebnovelCrawler",
+    "file": "sources/en/f/freewebnovel.py",
+    "class": "FreewebnovelCrawler",
+    "base_url": "https://freewebnovel.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://freewebnovel.com/sort/latest-novel",
+      "https://freewebnovel.com/sort/latest-release",
+      "https://freewebnovel.com/sort/completed-novel",
+      "https://freewebnovel.com/novel/naruto-world-tenseigan",
+      "https://freewebnovel.com/novel/myriad-heavens-rise-of-the-rune-god",
+      "https://freewebnovel.com/novel/stealing-spree",
+      "https://freewebnovel.com/novel/sss-awakening-starting-with-three-divine-skills-as-a-demigod",
+      "https://freewebnovel.com/novel/the-mages-5-fated-alphas-bl"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://freewebnovel.com/sort/latest-novel",
+      "https://freewebnovel.com/sort/latest-release",
+      "https://freewebnovel.com/sort/completed-novel",
+      "https://freewebnovel.com/novel/naruto-world-tenseigan"
+    ],
+    "status": "ok",
+    "novel_url": "https://freewebnovel.com/novel/naruto-world-tenseigan",
+    "title": "Naruto World: Tenseigan",
+    "author": "",
+    "chapters": 731,
+    "volumes": 8,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Chapter 1: The Dark Laboratory",
+      "Chapter 2: Special Genes",
+      "Chapter 3: The Defection Turmoil",
+      "Chapter 4: Leaving The Village",
+      "Chapter 5: Tenseigan",
+      "Chapter 6: Trap"
+    ],
+    "last_titles": [
+      "Chapter 729: Talking Past Each Other",
+      "Chapter 730: The Main Family’S Conspiracy",
+      "Chapter 731: The Storage Limit Of The Yin Seal"
+    ],
+    "sample_generic": [],
+    "errors": [
+      "read(https://freewebnovel.com/sort/latest-novel): LNException: Failed to parse chapter list",
+      "read(https://freewebnovel.com/sort/latest-release): LNException: Failed to parse chapter list",
+      "read(https://freewebnovel.com/sort/completed-novel): LNException: Failed to parse chapter list"
+    ],
+    "elapsed": 38.1
+  },
+  {
+    "source": "hostednovel.py:HostedNovelCom",
+    "file": "sources/en/h/hostednovel.py",
+    "class": "HostedNovelCom",
+    "base_url": "https://hostednovel.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [],
+    "tried": [],
+    "status": "no_novel",
+    "error": "home: Exhausted: L12 Super Bot Fight Mode for https://hostednovel.com/: L12 Super Bot Fight Mode is handled by direct, which ran and did not succeed: scored as automated [stop: L12 Super Bot Fight Mode is handled by direct, which ran and did not succeed: scored as automated]",
+    "errors": [
+      "home: Exhausted: L12 Super Bot Fight Mode for https://hostednovel.com/: L12 Super Bot Fight Mode is handled by direct, which ran and did not succeed: scored as automated [stop: L12 Super Bot Fight Mode is handled by direct, which ran and did not succeed: scored as automated]"
+    ],
+    "elapsed": 0.2
+  },
+  {
+    "source": "ixdzs.py:IxdzsCrawler",
+    "file": "sources/zh/ixdzs.py",
+    "class": "IxdzsCrawler",
+    "base_url": "https://ixdzs.tw/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://ixdzs.tw/read/579078",
+      "https://ixdzs.tw/read/647376",
+      "https://ixdzs.tw/read/648465",
+      "https://ixdzs.tw/read/646465",
+      "https://ixdzs.tw/read/644048",
+      "https://ixdzs.tw/read/643175",
+      "https://ixdzs.tw/read/664490",
+      "https://ixdzs.tw/read/664509"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://ixdzs.tw/read/579078"
+    ],
+    "status": "ok",
+    "novel_url": "https://ixdzs.tw/read/579078",
+    "title": "卡塞爾畢業后,我改行去盜墓了",
+    "author": "柚子丹甜",
+    "chapters": 1460,
+    "volumes": 15,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "第1章 遊戲角色已登錄",
+      "第2章 這人真的好討厭!",
+      "第3章 流沙之下樓蘭宮 一",
+      "第4章 流沙之下樓蘭宮 二",
+      "第5章 流沙之下樓蘭宮 三",
+      "第6章 流沙之下樓蘭宮"
+    ],
+    "last_titles": [
+      "第188章 觀影體·少兒不宜",
+      "第189章 觀影體·鄒弦",
+      "第190章 觀影體·原來是這樣解決的嗎"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 2.3
+  },
+  {
+    "source": "libread_com.py:LibreadComCrawler",
+    "file": "sources/en/l/libread_com.py",
+    "class": "LibreadComCrawler",
+    "base_url": "https://libread.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://libread.com/sort/latest-novels",
+      "https://libread.com/sort/latest-release",
+      "https://libread.com/sort/completed-novels",
+      "https://libread.com/sort/latest-release-novels",
+      "https://libread.com/libread/naruto-world-tenseigan-89661",
+      "https://libread.com/libread/myriad-heavens-rise-of-the-rune-god-129105",
+      "https://libread.com/libread/sss-awakening-starting-with-three-divine-skills-as-a-demigod-121704",
+      "https://libread.com/libread/the-mages-5-fated-alphas-bl-249411"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://libread.com/sort/latest-novels",
+      "https://libread.com/sort/latest-release",
+      "https://libread.com/sort/completed-novels",
+      "https://libread.com/sort/latest-release-novels",
+      "https://libread.com/libread/naruto-world-tenseigan-89661"
+    ],
+    "status": "ok",
+    "novel_url": "https://libread.com/libread/naruto-world-tenseigan-89661",
+    "title": "Naruto World: Tenseigan",
+    "author": "",
+    "chapters": 40,
+    "volumes": 1,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Chapter 1: The Dark Laboratory",
+      "Chapter 2: Special Genes",
+      "Chapter 3: The Defection Turmoil",
+      "Chapter 4: Leaving The Village",
+      "Chapter 5: Tenseigan",
+      "Chapter 6: Trap"
+    ],
+    "last_titles": [
+      "Chapter 38: The Deal",
+      "Chapter 39: Interception",
+      "Chapter 40: Secret"
+    ],
+    "sample_generic": [],
+    "errors": [
+      "read(https://libread.com/sort/latest-release): LNException: Novel title is missing",
+      "read(https://libread.com/sort/completed-novels): LNException: Novel title is missing",
+      "read(https://libread.com/sort/latest-release-novels): LNException: Novel title is missing"
+    ],
+    "elapsed": 4.1
+  },
+  {
+    "source": "mvlempyr.py:MVLEmpyrCrawler",
+    "file": "sources/en/m/mvlempyr.py",
+    "class": "MVLEmpyrCrawler",
+    "base_url": "https://www.mvlempyr.io/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://www.mvlempyr.io/novel/shadow-slave",
+      "https://www.mvlempyr.io/novel/cleaver-of-sin",
+      "https://www.mvlempyr.io/novel/evolving-my-undead-legion-in-a-game-like-world",
+      "https://www.mvlempyr.io/novel/the-innkeeper",
+      "https://www.mvlempyr.io/novel/infinite-mana-in-the-apocalypse",
+      "https://www.mvlempyr.io/novel/the-first-legendary-beast-master",
+      "https://www.mvlempyr.io/novel/cultivation-online",
+      "https://www.mvlempyr.io/novel/turns-out-im-in-a-villain-clan"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.mvlempyr.io/novel/shadow-slave"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.mvlempyr.io/novel/shadow-slave",
+    "title": "Shadow Slave",
+    "author": "",
+    "chapters": 3236,
+    "volumes": 33,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Chapter 1: Nightmare Begins",
+      "Chapter 2: Slave Caravan",
+      "Chapter 3: The Strings Of Fate",
+      "Chapter 4: Mountain King",
+      "Chapter 5: Broken Chains",
+      "Chapter 6: Confronting The Tyrant"
+    ],
+    "last_titles": [
+      "Chapter 3234: Memory Of Anger",
+      "Chapter 3235: Bitter Fate",
+      "Chapter 3236: Toto, We'Re Not In The Shadow Realm Anymore"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 28.9
+  },
+  {
+    "source": "novel543.py:Novel543",
+    "file": "sources/zh/novel543.py",
+    "class": "Novel543",
+    "base_url": "https://www.novel543.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://www.novel543.com/0101709452",
+      "https://www.novel543.com/1227709451",
+      "https://www.novel543.com/1126709450",
+      "https://www.novel543.com/1025709449",
+      "https://www.novel543.com/0621709445",
+      "https://www.novel543.com/0520709444",
+      "https://www.novel543.com/0217709441",
+      "https://www.novel543.com/0116709440"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.novel543.com/0101709452"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.novel543.com/0101709452",
+    "title": "乾女兒拿走我的非遺名額,可百鳥圖的絕技只有我會啊",
+    "author": "Flyinggir",
+    "chapters": 1,
+    "volumes": 1,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "乾女兒拿走我的非遺名額,可百鳥圖的絕技只有我會啊"
+    ],
+    "last_titles": [
+      "乾女兒拿走我的非遺名額,可百鳥圖的絕技只有我會啊"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 2.4
+  },
+  {
+    "source": "novelbuddy.py:NovelbuddyCrawler",
+    "file": "sources/en/n/novelbuddy.py",
+    "class": "NovelbuddyCrawler",
+    "base_url": "https://novelbuddy.me/",
+    "language": "",
+    "can_search": true,
+    "search_query": "shadow slave",
+    "discovery": "search",
+    "tried": [],
+    "status": "ok",
+    "novel_url": "https://novelbuddy.me/shadow-slave",
+    "title": "Shadow Slave",
+    "author": "Guiltythree",
+    "chapters": 3253,
+    "volumes": 33,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Chapter 1: Nightmare Begins",
+      "Chapter 2: Slave Caravan",
+      "Chapter 3: The Strings Of Fate",
+      "Chapter 4: Mountain King",
+      "Chapter 5: Broken Chains",
+      "Chapter 6: Confronting The Tyrant"
+    ],
+    "last_titles": [
+      "Chapter 3251 Life Is Desire",
+      "Chapter 3252 Preventative Measures",
+      "Chapter 3253 Functional Fate"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 7.4
+  },
+  {
+    "source": "novelfire.py:NovelFireCrawler",
+    "file": "sources/en/n/novelfire.py",
+    "class": "NovelFireCrawler",
+    "base_url": "https://novelfire.net/",
+    "language": "",
+    "can_search": true,
+    "search_query": "shadow slave",
+    "discovery": "search",
+    "tried": [],
+    "status": "ok",
+    "novel_url": "https://novelfire.net/book/shadow-slave",
+    "title": "Shadow Slave",
+    "author": "Guiltythree",
+    "chapters": 3256,
+    "volumes": 33,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Chapter 1 - 1: Nightmare Begins",
+      "Chapter 2 - 2: Slave Caravan",
+      "Chapter 3 - 3: The Strings Of Fate",
+      "Chapter 4 - 4: Mountain King",
+      "Chapter 5 - 5: Broken Chains",
+      "Chapter 6 - 6: Confronting The Tyrant"
+    ],
+    "last_titles": [
+      "Chapter 3254 Tendrils Of War",
+      "Chapter 3255 Quiet Before The Storm",
+      "Chapter 3256 City Of Gates"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 424.6
+  },
+  {
+    "source": "novelfull.py:NovelFullCrawler",
+    "file": "sources/en/n/novelfull.py",
+    "class": "NovelFullCrawler",
+    "base_url": "https://novelfull.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://novelfull.com/rise-from-a-low-class-family-to-martial-artist/chapter-1045-teng-wangshan-feeling-sorry-for-the-youngsters-in-the-clan-3.html",
+      "https://novelfull.com/quick-transmigration-cannon-fodders-record-of-counterattacks/chapter-3719-x-ray-vision-12.html",
+      "https://novelfull.com/immortality-starts-with-investment/chapter-1052-young-man-you-don-t-respect-me-enough.html",
+      "https://novelfull.com/cultivation-online/chapter-2734-karma-obelisk.html",
+      "https://novelfull.com/daqian-martial-saint/chapter-578-425-broken-soul-perfection-promotion-and-appointment.html",
+      "https://novelfull.com/beast-taming-i-can-add-points/chapter-560-321-blood-reversal.html",
+      "https://novelfull.com/the-strongest-talent-tree/chapter-518-515-the-jian-family-of-nanyue-country.html",
+      "https://novelfull.com/game-civilization-paradise/chapter-497-474-2nd-legion.html"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://novelfull.com/rise-from-a-low-class-family-to-martial-artist.html"
+    ],
+    "status": "ok",
+    "novel_url": "https://novelfull.com/rise-from-a-low-class-family-to-martial-artist.html",
+    "title": "Rise From A Low-Class Family To Martial Artist",
+    "author": "Nine Lights And Kindness",
+    "chapters": 1045,
+    "volumes": 11,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Chapter 1: Money Is Hard To Earn, Martial Arts Are Hard To Learn",
+      "Chapter 2 - 1: Money Is Hard To Earn, Martial Arts Are Hard To Learn_2",
+      "Chapter 3 - 2: The Most Cost-Effective Martial Arts Training",
+      "Chapter 4 - 3: Passing Through Hardship",
+      "Chapter 5 - 4: Favoritism In Dividing The Family",
+      "Chapter 6 - 4: Favoritism In Dividing The Family (Part 2)"
+    ],
+    "last_titles": [
+      "Chapter 1043: Teng Wangshan: Heartache For The Young Generation",
+      "Chapter 1044: Teng Wangshan: Caring For The Young In The Clan_2",
+      "Chapter 1045: Teng Wangshan: Feeling Sorry For The Youngsters In The Clan_3"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 1.7
+  },
+  {
+    "source": "novelfullin.py:NovelFullInCrawler",
+    "file": "sources/en/n/novelfullin.py",
+    "class": "NovelFullInCrawler",
+    "base_url": "https://www.novelfull.in/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://www.novelfull.in/zhutian-player-i-lord-summon-the-fourth-disaster/chapter-71",
+      "https://www.novelfull.in/who-let-this-ruthless-bandit-cultivate-immortality/chapter-168",
+      "https://www.novelfull.in/transmigrated-into-a-book-as-the-villain-he-invests-in-building-a-forbidden-force/chapter-256",
+      "https://www.novelfull.in/through-reincarnation-i-gradually-became-the-supreme-being/chapter-665",
+      "https://www.novelfull.in/the-azure-immortal-clan-s-refining-begins/chapter-335",
+      "https://www.novelfull.in/skip-this-just-tell-me-who-to-kill/chapter-146",
+      "https://www.novelfull.in/my-son-in-law-cultivates-immortality-and-i-m-spreading-my-family-line-in-the-cultivation-world/chapter-113",
+      "https://www.novelfull.in/national-fate-i-am-a-cultivator/chapter-198"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.novelfull.in/zhutian-player-i-lord-summon-the-fourth-disaster"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.novelfull.in/zhutian-player-i-lord-summon-the-fourth-disaster",
+    "title": "Zhutian Player: I, Lord, Summon The Fourth Disaster",
+    "author": "",
+    "chapters": 71,
+    "volumes": 1,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Chapter 1 : Transmigrated Into A Lord, Facing A Goblin Siege Right From The Start!",
+      "Chapter 2 : Flanking And Sneak Attack, Lord Skill Unlocked To Slay Elite Troops!",
+      "Chapter 3 : The Arrow Towers Show Their Power, Seize Treasures Amidst The Undead Tide And Level Up To Level 4!",
+      "Chapter 4 : Pre-Battle Frenzy - Treasure Hunt In The Mine Unlocks New Units!",
+      "Chapter 5 : The Bone Dragon Falls From The Sky, Morgana'S Dark Forbidden Spell!",
+      "Chapter 6 : The Elf Forest, The Treant Lord'S Emerald Core!"
+    ],
+    "last_titles": [
+      "Chapter 69 : The Realm Of Nothingness Opens, The Sole True God Of Chaos Ascends To The Supreme Ultimate Realm",
+      "Chapter 70 : The Ultimate Unity Of All Dimensions, The Eternal Legend Of The Overworked Lord",
+      "Chapter 71 : The Unknown Outer Realm Descends, A New Era Of Conquest For The Hardcore Lord"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 1.0
+  },
+  {
+    "source": "novelphoenix.py:NovelPhoenixCrawler",
+    "file": "sources/en/n/novelphoenix.py",
+    "class": "NovelPhoenixCrawler",
+    "base_url": "https://novelphoenix.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://novelphoenix.com/novel/last-gun-alchemist",
+      "https://novelphoenix.com/novel/the-broken-halo",
+      "https://novelphoenix.com/novel/mark-of-the-fool",
+      "https://novelphoenix.com/novel/incompatible-interspecies-wives",
+      "https://novelphoenix.com/novel/i-am-this-murims-crazy-bitch",
+      "https://novelphoenix.com/novel/absolute-regression",
+      "https://novelphoenix.com/novel/celestial-bloodline",
+      "https://novelphoenix.com/novel/the-innkeeper"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://novelphoenix.com/novel/last-gun-alchemist"
+    ],
+    "status": "ok",
+    "novel_url": "https://novelphoenix.com/novel/last-gun-alchemist",
+    "title": "Last Gun Alchemist",
+    "author": "Novel Phoenix",
+    "chapters": 100,
+    "volumes": 1,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Ch. 1 Guns To The Head: Kill Or Be Killed",
+      "Ch. 2 Pamela Ashenlocke",
+      "Ch. 3 Path Of Alchemy – Ashenlocke Lineage",
+      "Ch. 4 3.5. Training And Preparation For Survival",
+      "Ch. 5 Trial Two – Hunt & Survival",
+      "Ch. 6 Misunderstandings Or Speculations"
+    ],
+    "last_titles": [
+      "Ch. 98 Fifth Trial—Tower Defense Part Twenty-Two",
+      "Ch. 99 Fifth Trial—Tower Defense Part Twenty-Three",
+      "Ch. 100 Fifth Trial—Tower Defense Part Twenty-Fourth"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 1.3
+  },
+  {
+    "source": "novelrare.py:NovelrareCrawler",
+    "file": "sources/en/n/novelrare.py",
+    "class": "NovelrareCrawler",
+    "base_url": "https://novelrare.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://novelrare.com/novel/divinity-against-the-godly-system",
+      "https://novelrare.com/novel/mmorpg-the-almighty-ring",
+      "https://novelrare.com/novel/new-age-of-summoners",
+      "https://novelrare.com/novel/fate-online-shadow",
+      "https://novelrare.com/novel/omega-summoner",
+      "https://novelrare.com/novel/maxed-out-my-passive-skill-due-to-my-laziness",
+      "https://novelrare.com/novel/reincarnation-of-the-strongest-healer",
+      "https://novelrare.com/novel/warlock-apprentice"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://novelrare.com/novel/divinity-against-the-godly-system/"
+    ],
+    "status": "ok",
+    "novel_url": "https://novelrare.com/novel/divinity-against-the-godly-system/",
+    "title": "Divinity: Against The Godly System",
+    "author": "",
+    "chapters": 60,
+    "volumes": 1,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Chapter 1: The Beginning",
+      "Chapter 2: Rising To The Top",
+      "Chapter 3: Died Again",
+      "Chapter 4: Host Selection",
+      "Chapter 5: Real Fun Begins",
+      "Chapter 6: Back"
+    ],
+    "last_titles": [
+      "Chapter 663: 659: You Are Me",
+      "Chapter 664: 660: Origin Vs Origin",
+      "Chapter 665: 661: The End..."
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 2.9
+  },
+  {
+    "source": "penguinsquad.py:PenguinSquadCrawler",
+    "file": "sources/en/p/penguinsquad.py",
+    "class": "PenguinSquadCrawler",
+    "base_url": "https://penguin-squad.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://penguin-squad.com/novels/i-became-a-naval-admiral-in-a-romance-fantasy",
+      "https://penguin-squad.com/novels/a-space-marine-gets-a-status-window",
+      "https://penguin-squad.com/novels/i-climbed-the-tower-because-only-i-went-to-magic-school",
+      "https://penguin-squad.com/novels/my-dad-is-the-zenith",
+      "https://penguin-squad.com/novels/i-became-a-conductor-in-the-apocalypse",
+      "https://penguin-squad.com/novels/i-married-the-dragon-i-killed",
+      "https://penguin-squad.com/novels/damn-academy",
+      "https://penguin-squad.com/novels/the-pushover-crown-prince-in-the-romance-fantasy-is-no-more"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://penguin-squad.com/novels/i-became-a-naval-admiral-in-a-romance-fantasy"
+    ],
+    "status": "ok",
+    "novel_url": "https://penguin-squad.com/novels/i-became-a-naval-admiral-in-a-romance-fantasy",
+    "title": "I Became A Naval Admiral In A Romance Fantasy",
+    "author": "",
+    "chapters": 197,
+    "volumes": 2,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "0 Southern Admiral Kyle Leopold",
+      "1 Southern Normalization",
+      "2 Final Ultimatum",
+      "3 Siege Of Sarsen Fortress 1",
+      "4 Siege Of Sarsen Fortress 2",
+      "5 Gunboat Diplomacy"
+    ],
+    "last_titles": [
+      "The Nuclear Bombing",
+      "Judgment Day",
+      "Denial Of Reality"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 1.5
+  },
+  {
+    "source": "powanjuan.py:PowanjuanCrawler",
+    "file": "sources/zh/powanjuan.py",
+    "class": "PowanjuanCrawler",
+    "base_url": "https://www.powanjuan.cc/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://www.powanjuan.cc/cdn-cgi/l/email-protection",
+      "https://www.powanjuan.cc/wxxz2/18255",
+      "https://www.powanjuan.cc/dsyq/20823",
+      "https://www.powanjuan.cc/dsyq/20012",
+      "https://www.powanjuan.cc/dsyq/20821",
+      "https://www.powanjuan.cc/dsyq/20504",
+      "https://www.powanjuan.cc/wxxz/20335.html",
+      "https://www.powanjuan.cc/khjj/20810.html"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.powanjuan.cc/cdn-cgi/l/email-protection",
+      "https://www.powanjuan.cc/wxxz2/18255"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.powanjuan.cc/wxxz2/18255",
+    "title": "人在综武钓鱼,修炼天赋逆天",
+    "author": "砚下九影",
+    "chapters": 839,
+    "volumes": 9,
+    "generic_count": 839,
+    "generic_ratio": 1.0,
+    "first_titles": [
+      "第1节",
+      "第2节",
+      "第3节",
+      "第4节",
+      "第5节",
+      "第6节"
+    ],
+    "last_titles": [
+      "第837节",
+      "第838节",
+      "第839节"
+    ],
+    "sample_generic": [
+      "第1节",
+      "第2节",
+      "第3节",
+      "第4节",
+      "第5节"
+    ],
+    "errors": [
+      "read(https://www.powanjuan.cc/cdn-cgi/l/email-protection): HTTPError: 404 Client Error:  for url: https://www.powanjuan.cc/cdn-cgi/l/email-protection"
+    ],
+    "elapsed": 2.8
+  },
+  {
+    "source": "readnovelfull.py:ReadNovelFullCrawler",
+    "file": "sources/en/r/readnovelfull.py",
+    "class": "ReadNovelFullCrawler",
+    "base_url": "https://readnovelfull.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://readnovelfull.com/quick-transmigration-cannon-fodders-record-of-counterattacks/chapter-3719-x-ray-vision-12.html",
+      "https://readnovelfull.com/demonic-ponstar-system/chapter-1136-hero.html",
+      "https://readnovelfull.com/lust-system-harem-of-beautiful-women/chapter-1021-dont-scream-so-loudly.html",
+      "https://readnovelfull.com/weakest-beast-tamer-gets-all-sss-dragons/chapter-1364-taming-the-old-world-agonizing-await.html",
+      "https://readnovelfull.com/horror-game-developer-my-games-arent-that-scary/chapter-856-my-worth-1.html",
+      "https://readnovelfull.com/primordial-villain-with-a-slave-harem/chapter-2070-back-in-sarthal.html",
+      "https://readnovelfull.com/alchemy-master/chapter-1242-the-giant-pool.html",
+      "https://readnovelfull.com/evolution-begins-with-a-big-tree/chapter-1453-heaven-earth-and-living-beings.html"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://readnovelfull.com/quick-transmigration-cannon-fodders-record-of-counterattacks.html"
+    ],
+    "status": "ok",
+    "novel_url": "https://readnovelfull.com/quick-transmigration-cannon-fodders-record-of-counterattacks.html",
+    "title": "Quick Transmigration Cannon Fodder'S Record Of Counterattacks",
+    "author": "很是矫情, Hen Shi Jiao Qing",
+    "chapters": 3719,
+    "volumes": 38,
+    "generic_count": 330,
+    "generic_ratio": 0.089,
+    "first_titles": [
+      "Chapter 1: It Was Finally Over",
+      "Chapter 2: Wait For Fate",
+      "Chapter 3: Task-Taker",
+      "Chapter 4: Ace Academy",
+      "Chapter 5: Transferred To The Wrong World",
+      "Chapter 6: The School Doctor"
+    ],
+    "last_titles": [
+      "Chapter 3717: X-Ray Vision (10)",
+      "Chapter 3718: X-Ray Vision (11)",
+      "Chapter 3719: X-Ray Vision (12)"
+    ],
+    "sample_generic": [
+      "Chapter 1766",
+      "Chapter 1767",
+      "Chapter 1768",
+      "Chapter 1769",
+      "Chapter 1770"
+    ],
+    "errors": [],
+    "elapsed": 3.9
+  },
+  {
+    "source": "sonicmtl.py:SonicMTLCrawler",
+    "file": "sources/en/s/sonicmtl.py",
+    "class": "SonicMTLCrawler",
+    "base_url": "https://www.sonicmtl.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://www.sonicmtl.com/novel/the-treasure-generating-bowl",
+      "https://www.sonicmtl.com/novel/beast-taming-starting-from-zero",
+      "https://www.sonicmtl.com/novel/complete-martial-arts-attributes",
+      "https://www.sonicmtl.com/novel/mtl-beastmaster-of-the-ages",
+      "https://www.sonicmtl.com/novel/i-can-see-through-everything",
+      "https://www.sonicmtl.com/novel/terran-guardian",
+      "https://www.sonicmtl.com/novel/keyboard-immortal-mtl-novel",
+      "https://www.sonicmtl.com/novel/wizard-starting-with-synthesized-gems"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.sonicmtl.com/novel/the-treasure-generating-bowl"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.sonicmtl.com/novel/the-treasure-generating-bowl",
+    "title": "The Treasure Generating Bowl",
+    "author": "",
+    "chapters": 1786,
+    "volumes": 18,
+    "generic_count": 1786,
+    "generic_ratio": 1.0,
+    "first_titles": [
+      "Chapter 1",
+      "Chapter 2",
+      "Chapter 3",
+      "Chapter 4",
+      "Chapter 5",
+      "Chapter 6"
+    ],
+    "last_titles": [
+      "Chapter 1784",
+      "Chapter 1785",
+      "Chapter 1786"
+    ],
+    "sample_generic": [
+      "Chapter 1",
+      "Chapter 2",
+      "Chapter 3",
+      "Chapter 4",
+      "Chapter 5"
+    ],
+    "errors": [],
+    "elapsed": 5.3
+  },
+  {
+    "source": "syosetu.py:SyosetuCrawler",
+    "file": "sources/ja/syosetu.py",
+    "class": "SyosetuCrawler",
+    "base_url": "https://ncode.syosetu.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://syosetu.com/syuppan/view/bookid/9750",
+      "https://blog.syosetu.com/article/view/article_id/5306",
+      "https://ncode.syosetu.com/n6373lj",
+      "https://ncode.syosetu.com/n8065ie",
+      "https://ncode.syosetu.com/n1512hw",
+      "https://ncode.syosetu.com/n0861jy",
+      "https://ncode.syosetu.com/n3975my",
+      "https://ncode.syosetu.com/n6958mk"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://syosetu.com/syuppan/view/bookid/9750",
+      "https://blog.syosetu.com/article/view/article_id/5306",
+      "https://ncode.syosetu.com/n6373lj"
+    ],
+    "status": "ok",
+    "novel_url": "https://ncode.syosetu.com/n6373lj",
+    "title": "善き吸血鬼は血を求める",
+    "author": "",
+    "chapters": 68,
+    "volumes": 1,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "1 飢えた吸血鬼は血を求める",
+      "2 アーカイブ資料:立ち入り禁止区域への侵入者の配信記録",
+      "3 飢えた吸血鬼は(うっかり)血を得る",
+      "4 飢えた吸血鬼は化物と戦う",
+      "5 飢えた吸血鬼は対話を試みる",
+      "6 飢えた吸血鬼は魔法少女と出会う"
+    ],
+    "last_titles": [
+      "66 時の吸血鬼は最新ドローンを得る",
+      "67 時の吸血鬼は人形を操る",
+      "68 時の吸血鬼は名を名乗る"
+    ],
+    "sample_generic": [],
+    "errors": [
+      "read(https://syosetu.com/syuppan/view/bookid/9750): LNException: Novel title is missing",
+      "read(https://blog.syosetu.com/article/view/article_id/5306): LNException: Novel title is missing"
+    ],
+    "elapsed": 4.6
+  },
+  {
+    "source": "syosetuorg.py:SyosetuOrgCrawler",
+    "file": "sources/ja/syosetuorg.py",
+    "class": "SyosetuOrgCrawler",
+    "base_url": "https://syosetu.org/",
+    "language": "",
+    "can_search": false,
+    "candidates": [],
+    "tried": [],
+    "status": "no_novel",
+    "error": "home: Exhausted: L12 Super Bot Fight Mode for https://syosetu.org/: L12 Super Bot Fight Mode is handled by direct, which ran and did not succeed: scored as automated [stop: L12 Super Bot Fight Mode is handled by direct, which ran and did not succeed: scored as automated]",
+    "errors": [
+      "home: Exhausted: L12 Super Bot Fight Mode for https://syosetu.org/: L12 Super Bot Fight Mode is handled by direct, which ran and did not succeed: scored as automated [stop: L12 Super Bot Fight Mode is handled by direct, which ran and did not succeed: scored as automated]"
+    ],
+    "elapsed": 0.3
+  },
+  {
+    "source": "trxs.py:TrxsCrawler",
+    "file": "sources/zh/trxs.py",
+    "class": "TrxsCrawler",
+    "base_url": "https://trxs.cc/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://trxs.cc/cdn-cgi/l/email-protection",
+      "https://trxs.cc/gbook.html",
+      "https://trxs.cc/tongren/12709.html",
+      "https://trxs.cc/tongren/12695.html",
+      "https://trxs.cc/tongren/12714.html",
+      "https://trxs.cc/tongren/12427.html",
+      "https://trxs.cc/tongren/11983.html",
+      "https://trxs.cc/tongren/11806.html"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://trxs.cc/cdn-cgi/l/email-protection",
+      "https://trxs.cc/gbook.html",
+      "https://trxs.cc/tongren/12709.html"
+    ],
+    "status": "ok",
+    "novel_url": "https://trxs.cc/tongren/12709.html",
+    "title": "实教,我的逆袭系统提前了二十年?(1-157)",
+    "author": "一之濑莲",
+    "chapters": 210,
+    "volumes": 3,
+    "generic_count": 210,
+    "generic_ratio": 1.0,
+    "first_titles": [
+      "第1节",
+      "第2节",
+      "第3节",
+      "第4节",
+      "第5节",
+      "第6节"
+    ],
+    "last_titles": [
+      "第208节",
+      "第209节",
+      "第210节"
+    ],
+    "sample_generic": [
+      "第1节",
+      "第2节",
+      "第3节",
+      "第4节",
+      "第5节"
+    ],
+    "errors": [
+      "read(https://trxs.cc/cdn-cgi/l/email-protection): HTTPError: 404 Client Error:  for url: https://trxs.cc/cdn-cgi/l/email-protection",
+      "read(https://trxs.cc/gbook.html): AssertionError: No novel title"
+    ],
+    "elapsed": 1.9
+  },
+  {
+    "source": "webnovel.py:WebnovelCrawler",
+    "file": "sources/en/w/webnovel.py",
+    "class": "WebnovelCrawler",
+    "base_url": "https://m.webnovel.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://www.webnovel.com/cdn-cgi/l/email-protection#2c5e494f5e594558414942586c5b494e42435a4940024f4341",
+      "https://www.webnovel.com/book/32824130400116105",
+      "https://www.webnovel.com/book/33667044200629305",
+      "https://www.webnovel.com/book/11022733006234505",
+      "https://www.webnovel.com/book/22196546206090805",
+      "https://www.webnovel.com/stories/fanfic-anime-comics",
+      "https://www.webnovel.com/stories/fanfic-book-literature",
+      "https://dynamic.webnovel.com/download"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.webnovel.com/cdn-cgi/l/email-protection#2c5e494f5e594558414942586c5b494e42435a4940024f4341",
+      "https://www.webnovel.com/book/32824130400116105"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.webnovel.com/book/32824130400116105",
+    "title": "Cleaver Of Sin",
+    "author": "Lordtee",
+    "chapters": 36,
+    "volumes": 5,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Rank",
+      "Lectures",
+      "Hell Mode",
+      "Tenth Son",
+      "Primarch",
+      "Handkerchief"
+    ],
+    "last_titles": [
+      "Leaving For The First Time",
+      "Before Dawn",
+      "First True Battle"
+    ],
+    "sample_generic": [],
+    "errors": [
+      "read(https://www.webnovel.com/cdn-cgi/l/email-protection#2c5e494f5e594558414942586c5b494e42435a4940024f4341): LNException: Invalid novel URL"
+    ],
+    "elapsed": 4.7
+  },
+  {
+    "source": "webnoveltranslations.py:WebNovelTranslationsCrawler",
+    "file": "sources/en/w/webnoveltranslations.py",
+    "class": "WebNovelTranslationsCrawler",
+    "base_url": "https://wntl.net/",
+    "language": "",
+    "can_search": true,
+    "search_query": "shadow slave",
+    "discovery": "search",
+    "tried": [],
+    "status": "ok",
+    "novel_url": "https://wntl.net/series/erk",
+    "title": "Eternally Regressing Knight",
+    "author": "소울풍 소울풍",
+    "chapters": 565,
+    "volumes": 6,
+    "generic_count": 1,
+    "generic_ratio": 0.002,
+    "first_titles": [
+      "Chapter 1: My Dream Was To Be A Knight",
+      "Chapter 2: Life Flashes Before Your Eyes",
+      "Chapter 3 : One Day",
+      "Chapter 4: Heart Of The Beast",
+      "Chapter 5: Valen-Style Swordsmanship",
+      "Chapter 6: The Pain Of Split Hands"
+    ],
+    "last_titles": [
+      "Chapter 563: Why Remain In The Knight Order?",
+      "Chapter 564: The Last Outing",
+      "Chapter 565: The Field Where The Holy Mother Stayed"
+    ],
+    "sample_generic": [
+      "Chapter 491"
+    ],
+    "errors": [],
+    "elapsed": 1.2
+  },
+  {
+    "source": "wtrlab.py:WtrLab",
+    "file": "sources/multi/wtrlab.py",
+    "class": "WtrLab",
+    "base_url": "https://wtr-lab.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://wtr-lab.com/en/leaderboard",
+      "https://wtr-lab.com/en/news?type=changelog",
+      "https://wtr-lab.com/en/public-stats",
+      "https://wtr-lab.com/en"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.wtr-lab.com/en/serie-114150/freeblade-emblem-of-the-dead"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.wtr-lab.com/en/serie-114150/freeblade-emblem-of-the-dead",
+    "title": "Mysterious Resurrection : I Take Control Of Myself",
+    "author": "四季雨落",
+    "chapters": 58,
+    "volumes": 1,
+    "generic_count": 0,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "第1章 黄昏",
+      "第2章 猫鼠游戏",
+      "第3章 三章即死",
+      "第4章 鬼域消散",
+      "第5章 李什么平",
+      "第6章 神秘的林远"
+    ],
+    "last_titles": [
+      "第62章 打破的平衡",
+      "第63章 借鬼杀人",
+      "第64章 朋友圈,林总"
+    ],
+    "sample_generic": [],
+    "errors": [],
+    "elapsed": 2.7
+  },
+  {
+    "source": "wuxiabox.py:Wuxiabox",
+    "file": "sources/en/w/wuxiabox.py",
+    "class": "Wuxiabox",
+    "base_url": "https://www.wuxiabox.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://www.wuxiabox.com/novel/scoring-the-sacred-body-of-the-ancients-from-the-get-go.html",
+      "https://www.wuxiabox.com/novel/a-hundredfold-training-system-instantly-upgrades-999.html",
+      "https://www.wuxiabox.com/novel/godly-choice-system.html",
+      "https://www.wuxiabox.com/novel/one-click-training-system-instantly-millions.html",
+      "https://www.wuxiabox.com/novel/the-alchemist-of-harry-potter.html",
+      "https://www.wuxiabox.com/novel/bringing-the-farm-to-live-in-another-world.html",
+      "https://www.wuxiabox.com/novel/qb6870.html",
+      "https://www.wuxiabox.com/novel/qb6868.html"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.wuxiabox.com/novel/scoring-the-sacred-body-of-the-ancients-from-the-get-go.html"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.wuxiabox.com/novel/scoring-the-sacred-body-of-the-ancients-from-the-get-go.html",
+    "title": "Scoring The Sacred Body Of The Ancients From The Get-Go",
+    "author": "God J",
+    "chapters": 3889,
+    "volumes": 39,
+    "generic_count": 6,
+    "generic_ratio": 0.002,
+    "first_titles": [
+      "Chapter 1 Signing In To The Holy Eucharist, The Halloween Pilgrimage Vision!",
+      "Chapter 2 Alarming The 8Th Ancestor, The Identity Of The Son Of God, Sequence Number 0!",
+      "Chapter 3: The Powerful God Of The Kidney, The Sign-In Place Of The Ancient Monument",
+      "Chapter 4 Jun Linglong, 7 Orifices Linglong Heart, Who Is Jun Tiandi?",
+      "Chapter 5 Signing In To The God Elephant Suppressing Prison Force, A 3-Year-Old Linghai Realm Master",
+      "Chapter 6 Breaking The Eternal Realm, Jun Linglong Wants To Follow?"
+    ],
+    "last_titles": [
+      "Chapter 3598: Harvesting Daoyan'S Secret Treasures, Luo Feng'S Hatred, And The Soul Devour",
+      "Chapter 3599 Cooperation With The Soul Devouring Clan, The Luo Clan'S Attitude Towards Luo Feng",
+      "Chapter 3600 During The Gap Between Him And Luo Jianjia, Hades Sneaked Into The Rebel Territory"
+    ],
+    "sample_generic": [
+      "Chapter 89",
+      "Chapter 297",
+      "Chapter 338",
+      "Chapter 804",
+      "Chapter 763"
+    ],
+    "errors": [],
+    "elapsed": 24.1
+  },
+  {
+    "source": "wuxiaspot.py:WuxiaSpotCrawler",
+    "file": "sources/en/w/wuxiaspot.py",
+    "class": "WuxiaSpotCrawler",
+    "base_url": "https://www.wuxiaspot.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [
+      "https://www.wuxiaspot.com/novel/national-transfer-necromancer-i-am-a-disaster.html",
+      "https://www.wuxiaspot.com/novel/top-talent-game-upgrade.html",
+      "https://www.wuxiaspot.com/novel/in-the-universe-online-game-i-can-specify-the-drop.html",
+      "https://www.wuxiaspot.com/novel/my-understanding-defies-heaven-i-create-laws-and-preach-in-the-heavens.html",
+      "https://www.wuxiaspot.com/novel/fantasy-give-opportunities-and-double-the-rewards.html",
+      "https://www.wuxiaspot.com/novel/valkyrie-domination.html",
+      "https://www.wuxiaspot.com/novel/qb6870.html",
+      "https://www.wuxiaspot.com/novel/qb6868.html"
+    ],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.wuxiaspot.com/novel/national-transfer-necromancer-i-am-a-disaster.html"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.wuxiaspot.com/novel/national-transfer-necromancer-i-am-a-disaster.html",
+    "title": "National Transfer: Necromancer! I Am A Disaster",
+    "author": "Man_Tu_De_Zhu",
+    "chapters": 3318,
+    "volumes": 34,
+    "generic_count": 1,
+    "generic_ratio": 0.0,
+    "first_titles": [
+      "Chapter 1: The Class Transfer Ceremony Begins",
+      "Chapter 2 The Vision Of Job Change, I Will Not Lose To You",
+      "Chapter 3 The Skeleton Warrior Coming Out Of The Garbage Dump",
+      "Chapter 4 Have You Taken A Fancy To Our Silent Language?",
+      "Chapter 5 God-Level Talent, God-Level Passive, Unbeatable Xiaoqiang",
+      "Chapter 6 Solo Or In Teams"
+    ],
+    "last_titles": [
+      "Section 3098",
+      "Section 3099",
+      "Section 3100"
+    ],
+    "sample_generic": [
+      "Chapter 2680"
+    ],
+    "errors": [],
+    "elapsed": 22.8
+  },
+  {
+    "source": "wuxiaworldcom.py:WuxiaworldComCrawler",
+    "file": "sources/en/w/wuxiaworldcom.py",
+    "class": "WuxiaworldComCrawler",
+    "base_url": "https://www.wuxiaworld.com/",
+    "language": "",
+    "can_search": false,
+    "candidates": [],
+    "discovery": "homepage",
+    "tried": [
+      "https://www.wuxiaworld.com/novel/against-the-gods"
+    ],
+    "status": "ok",
+    "novel_url": "https://www.wuxiaworld.com/novel/against-the-gods",
+    "title": "Against The Gods",
+    "author": "Mars Gravity(火星引力)",
+    "chapters": 2196,
+    "volumes": 21,
+    "generic_count": 19,
+    "generic_ratio": 0.009,
+    "first_titles": [
+      "Prologue",
+      "Chapter 1 – Yun Che, Xiao Che",
+      "Chapter 2 – Losing Control",
+      "Chapter 3 – Marry Me?",
+      "Chapter 4 – The Wedding Procession",
+      "Chapter 5 – The Wedding Ceremony"
+    ],
+    "last_titles": [
+      "Chapter 2191- Shadow",
+      "Chapter 2192 - Jade Carving",
+      "Chapter 2193 - A Vow For Life (1)"
+    ],
+    "sample_generic": [
+      "Chapter 1345",
+      "Chapter 1529",
+      "Chapter 1530",
+      "Chapter 1532",
+      "Chapter 1533"
+    ],
+    "errors": [],
+    "elapsed": 2.2
+  },
+  {
+    "source": "xbanxia.py:Xbanxia",
+    "file": "sources/zh/xbanxia.py",
+    "class": "Xbanxia",
+    "base_url": "https://www.xbanxia.cc/",
+    "language": "",
+    "can_search": false,
+    "candidates": [],
+    "tried": [],
+    "status": "no_novel",
+    "error": "home: Exhausted: L9 Managed JavaScript challenge for https://www.xbanxia.cc/: L9 Managed JavaScript challenge is beyond every configured tier (direct is the strongest). Configure a browser solver. [stop: L9 Managed JavaScript challenge is beyond every configured tier (direct is the strongest). Configure a browser solver.]",
+    "errors": [
+      "home: Exhausted: L9 Managed JavaScript challenge for https://www.xbanxia.cc/: L9 Managed JavaScript challenge is beyond every configured tier (direct is the strongest). Configure a browser solver. [stop: L9 Managed JavaScript challenge is beyond every configured tier (direct is the strongest). Configure a browser solver.]"
+    ],
+    "elapsed": 0.3
+  }
+]

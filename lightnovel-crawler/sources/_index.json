@@ -1,0 +1,1109 @@
+{
+  "v": 9999999999,
+  "app": {
+    "windows": "https://go.bitanon.dev/lncrawl-windows",
+    "linux": "https://go.bitanon.dev/lncrawl-linux",
+    "version": "4.13.1",
+    "home": null,
+    "pypi": "https://pypi.org/project/lightnovel-crawler/4.13.1/"
+  },
+  "rejected": {
+    "https://www.69shu.pro/": "Domain is parked and for sale",
+    "https://www.69shuba.pro/": "Domain is parked and for sale",
+    "https://www.69xinshu.com/": "Site is down"
+  },
+  "supported": {
+    "http://novelfull.com/": "0280d2ad55af148cebbcc23b01f76501",
+    "https://bednovel.com/": "8fa5bb4014a0aaab31786ac2dbbc333c",
+    "https://daotranslate.com/": "798d96c887453defdb9709c78ba8ece0",
+    "https://daotranslate.us/": "798d96c887453defdb9709c78ba8ece0",
+    "https://dobytranslations.com/": "4421d09dd09403f84372882e8ae91513",
+    "https://fenrirealm.com/": "4f505623c330fb57ed143b033d0ca01a",
+    "https://freewebnovel.com/": "060850d5752549642e6f723f7b03bb85",
+    "https://hostednovel.com/": "b307464543bf11b8218d23fd1a90acc1",
+    "https://ixdzs.tw/": "cbb7a70d622bdffa28b6c9c7fd6275f5",
+    "https://ixdzs8.com/": "cbb7a70d622bdffa28b6c9c7fd6275f5",
+    "https://libread.com/": "612bf43dcf79faea5f31b4bcef0daefe",
+    "https://ncode.syosetu.com/": "dd2266389af7f6d706b09c50d28ce4f6",
+    "https://novelbuddy.me/": "c0a3610807e73628eb7808e2fb29c820",
+    "https://novelfire.net/": "56aa7cc70c505f99e9a10ec7c56b689b",
+    "https://novelfull.com/": "0280d2ad55af148cebbcc23b01f76501",
+    "https://novelfull.net/": "0280d2ad55af148cebbcc23b01f76501",
+    "https://novelphoenix.com/": "30de658a792c6660925500d64c6b32af",
+    "https://novelrare.com/": "d8ed056fd221ba852f089f6af8ba8082",
+    "https://novgo.net/": "98febb53ce66264b8a06f4f372c71d40",
+    "https://penguin-squad.com/": "32623d94a44b47efc7d00c8521bb7972",
+    "https://readnovelfull.com/": "b2c77d2e9de9270e05fd80bc6fafc8f4",
+    "https://sonicmtl.com/": "1923c3044c9bf0f77e7535bf2709bbab",
+    "https://syosetu.org/": "6b823650e90e6aded6791efc2cb91f31",
+    "https://trxs.cc/": "d9638d761228f9620f622cea555a1f8b",
+    "https://webnoveltranslations.com/": "a03224c0dcce86ee958513dc4a3738e0",
+    "https://wntl.net/": "a03224c0dcce86ee958513dc4a3738e0",
+    "https://wtr-lab.com/": "3959541b769a379cac11be325f583b2a",
+    "https://www.69shuba.com/": "3d2d575996fc57d75742cfc78a8c4ae3",
+    "https://www.chereads.com/": "1cfe31cb41f5bdd6287dde4da36a442a",
+    "https://www.ddtxt8.cc/": "78b48929359c98fcc390c70e1df40718",
+    "https://www.ddxss.cc/": "78b48929359c98fcc390c70e1df40718",
+    "https://www.fanmtl.com/": "ac58f2f9c01e3a844372f0ab4ff75244",
+    "https://www.mvlempyr.io/": "a2b914d92f26e020ea1ad327257502df",
+    "https://www.novel543.com/": "ce0d07f5437c799e095e7b3cddce6be3",
+    "https://www.novelfull.in/": "9c2af34c302d110c6d06fa9e7db71f11",
+    "https://www.piaotia.com/": "9561365f9a5c114f1be21c456ef9ff8e",
+    "https://www.piaotian.com/": "9561365f9a5c114f1be21c456ef9ff8e",
+    "https://www.powanjuan.cc/": "70e5c69ad6a634604d43e2cd29e36d65",
+    "https://www.ptwxz.com/": "9561365f9a5c114f1be21c456ef9ff8e",
+    "https://www.sonicmtl.com/": "1923c3044c9bf0f77e7535bf2709bbab",
+    "https://www.webnovel.com/": "0b826eeed91f9b60eb5a7802ac9fad2d",
+    "https://www.wuxiabox.com/": "ef87f7a0cd90061014f7b9895a89969b",
+    "https://www.wuxiaspot.com/": "948db6c03f5b64b95936291975ad0a44",
+    "https://www.wuxiaworld.com/": "6ef17917ddbd5d2bbea8b18cb55d5876",
+    "https://www.xbanxia.com/": "93bff9ed386d79b0bd94389087c7d838"
+  },
+  "contributors": {
+    "Aeterno8": {
+      "login": "Aeterno8",
+      "id": 109911779,
+      "node_id": "U_kgDOBo0e4w",
+      "avatar_url": "https://avatars.githubusercontent.com/u/109911779?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Aeterno8",
+      "html_url": "https://github.com/Aeterno8",
+      "followers_url": "https://api.github.com/users/Aeterno8/followers",
+      "following_url": "https://api.github.com/users/Aeterno8/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Aeterno8/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Aeterno8/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Aeterno8/subscriptions",
+      "organizations_url": "https://api.github.com/users/Aeterno8/orgs",
+      "repos_url": "https://api.github.com/users/Aeterno8/repos",
+      "events_url": "https://api.github.com/users/Aeterno8/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Aeterno8/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false,
+      "contributions": 8
+    },
+    "CryZFix": {
+      "login": "CryZFix",
+      "id": 13964422,
+      "node_id": "MDQ6VXNlcjEzOTY0NDIy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13964422?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CryZFix",
+      "html_url": "https://github.com/CryZFix",
+      "followers_url": "https://api.github.com/users/CryZFix/followers",
+      "following_url": "https://api.github.com/users/CryZFix/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CryZFix/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CryZFix/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CryZFix/subscriptions",
+      "organizations_url": "https://api.github.com/users/CryZFix/orgs",
+      "repos_url": "https://api.github.com/users/CryZFix/repos",
+      "events_url": "https://api.github.com/users/CryZFix/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CryZFix/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false,
+      "contributions": 43
+    },
+    "Galunid": {
+      "login": "Galunid",
+      "id": 10298730,
+      "node_id": "MDQ6VXNlcjEwMjk4NzMw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10298730?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Galunid",
+      "html_url": "https://github.com/Galunid",
+      "followers_url": "https://api.github.com/users/Galunid/followers",
+      "following_url": "https://api.github.com/users/Galunid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Galunid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Galunid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Galunid/subscriptions",
+      "organizations_url": "https://api.github.com/users/Galunid/orgs",
+      "repos_url": "https://api.github.com/users/Galunid/repos",
+      "events_url": "https://api.github.com/users/Galunid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Galunid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false,
+      "contributions": 15
+    },
+    "SirGryphin": {
+      "login": "SirGryphin",
+      "id": 36343615,
+      "node_id": "MDQ6VXNlcjM2MzQzNjE1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36343615?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/SirGryphin",
+      "html_url": "https://github.com/SirGryphin",
+      "followers_url": "https://api.github.com/users/SirGryphin/followers",
+      "following_url": "https://api.github.com/users/SirGryphin/following{/other_user}",
+      "gists_url": "https://api.github.com/users/SirGryphin/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/SirGryphin/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/SirGryphin/subscriptions",
+      "organizations_url": "https://api.github.com/users/SirGryphin/orgs",
+      "repos_url": "https://api.github.com/users/SirGryphin/repos",
+      "events_url": "https://api.github.com/users/SirGryphin/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/SirGryphin/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false,
+      "contributions": 128
+    },
+    "Zokhoi": {
+      "login": "Zokhoi",
+      "id": 20432565,
+      "node_id": "MDQ6VXNlcjIwNDMyNTY1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20432565?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Zokhoi",
+      "html_url": "https://github.com/Zokhoi",
+      "followers_url": "https://api.github.com/users/Zokhoi/followers",
+      "following_url": "https://api.github.com/users/Zokhoi/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Zokhoi/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Zokhoi/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Zokhoi/subscriptions",
+      "organizations_url": "https://api.github.com/users/Zokhoi/orgs",
+      "repos_url": "https://api.github.com/users/Zokhoi/repos",
+      "events_url": "https://api.github.com/users/Zokhoi/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Zokhoi/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false,
+      "contributions": 7
+    },
+    "dipu-bd": {
+      "login": "dipu-bd",
+      "id": 5158124,
+      "node_id": "MDQ6VXNlcjUxNTgxMjQ=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5158124?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/dipu-bd",
+      "html_url": "https://github.com/dipu-bd",
+      "followers_url": "https://api.github.com/users/dipu-bd/followers",
+      "following_url": "https://api.github.com/users/dipu-bd/following{/other_user}",
+      "gists_url": "https://api.github.com/users/dipu-bd/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/dipu-bd/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/dipu-bd/subscriptions",
+      "organizations_url": "https://api.github.com/users/dipu-bd/orgs",
+      "repos_url": "https://api.github.com/users/dipu-bd/repos",
+      "events_url": "https://api.github.com/users/dipu-bd/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/dipu-bd/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false,
+      "contributions": 4621
+    },
+    "idMysteries": {
+      "login": "idMysteries",
+      "id": 11484976,
+      "node_id": "MDQ6VXNlcjExNDg0OTc2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11484976?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/idMysteries",
+      "html_url": "https://github.com/idMysteries",
+      "followers_url": "https://api.github.com/users/idMysteries/followers",
+      "following_url": "https://api.github.com/users/idMysteries/following{/other_user}",
+      "gists_url": "https://api.github.com/users/idMysteries/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/idMysteries/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/idMysteries/subscriptions",
+      "organizations_url": "https://api.github.com/users/idMysteries/orgs",
+      "repos_url": "https://api.github.com/users/idMysteries/repos",
+      "events_url": "https://api.github.com/users/idMysteries/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/idMysteries/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false,
+      "contributions": 170
+    },
+    "jere344": {
+      "login": "jere344",
+      "id": 86294972,
+      "node_id": "MDQ6VXNlcjg2Mjk0OTcy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/86294972?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jere344",
+      "html_url": "https://github.com/jere344",
+      "followers_url": "https://api.github.com/users/jere344/followers",
+      "following_url": "https://api.github.com/users/jere344/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jere344/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jere344/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jere344/subscriptions",
+      "organizations_url": "https://api.github.com/users/jere344/orgs",
+      "repos_url": "https://api.github.com/users/jere344/repos",
+      "events_url": "https://api.github.com/users/jere344/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jere344/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false,
+      "contributions": 106
+    },
+    "kuwoyuki": {
+      "login": "kuwoyuki",
+      "id": 51709703,
+      "node_id": "MDQ6VXNlcjUxNzA5NzAz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/51709703?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kuwoyuki",
+      "html_url": "https://github.com/kuwoyuki",
+      "followers_url": "https://api.github.com/users/kuwoyuki/followers",
+      "following_url": "https://api.github.com/users/kuwoyuki/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kuwoyuki/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kuwoyuki/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kuwoyuki/subscriptions",
+      "organizations_url": "https://api.github.com/users/kuwoyuki/orgs",
+      "repos_url": "https://api.github.com/users/kuwoyuki/repos",
+      "events_url": "https://api.github.com/users/kuwoyuki/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kuwoyuki/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false,
+      "contributions": 32
+    },
+    "watzeedzad": {
+      "login": "watzeedzad",
+      "id": 16551821,
+      "node_id": "MDQ6VXNlcjE2NTUxODIx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16551821?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/watzeedzad",
+      "html_url": "https://github.com/watzeedzad",
+      "followers_url": "https://api.github.com/users/watzeedzad/followers",
+      "following_url": "https://api.github.com/users/watzeedzad/following{/other_user}",
+      "gists_url": "https://api.github.com/users/watzeedzad/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/watzeedzad/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/watzeedzad/subscriptions",
+      "organizations_url": "https://api.github.com/users/watzeedzad/orgs",
+      "repos_url": "https://api.github.com/users/watzeedzad/repos",
+      "events_url": "https://api.github.com/users/watzeedzad/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/watzeedzad/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false,
+      "contributions": 24
+    },
+    "yudilee": {
+      "login": "yudilee",
+      "id": 7065691,
+      "node_id": "MDQ6VXNlcjcwNjU2OTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7065691?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yudilee",
+      "html_url": "https://github.com/yudilee",
+      "followers_url": "https://api.github.com/users/yudilee/followers",
+      "following_url": "https://api.github.com/users/yudilee/following{/other_user}",
+      "gists_url": "https://api.github.com/users/yudilee/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/yudilee/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/yudilee/subscriptions",
+      "organizations_url": "https://api.github.com/users/yudilee/orgs",
+      "repos_url": "https://api.github.com/users/yudilee/repos",
+      "events_url": "https://api.github.com/users/yudilee/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/yudilee/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false,
+      "contributions": 218
+    },
+    "zerty": {
+      "login": "zerty",
+      "id": 4232921,
+      "node_id": "MDQ6VXNlcjQyMzI5MjE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4232921?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/zerty",
+      "html_url": "https://github.com/zerty",
+      "followers_url": "https://api.github.com/users/zerty/followers",
+      "following_url": "https://api.github.com/users/zerty/following{/other_user}",
+      "gists_url": "https://api.github.com/users/zerty/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/zerty/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/zerty/subscriptions",
+      "organizations_url": "https://api.github.com/users/zerty/orgs",
+      "repos_url": "https://api.github.com/users/zerty/repos",
+      "events_url": "https://api.github.com/users/zerty/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/zerty/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false,
+      "contributions": 65
+    }
+  },
+  "crawlers": {
+    "0280d2ad55af148cebbcc23b01f76501": {
+      "version": 1711433823,
+      "md5": "adee5c5f039c86df00f12e9b49b2baf6",
+      "file_path": "sources/en/n/novelfull.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 50,
+      "contributors": [
+        "Galunid",
+        "SirGryphin",
+        "dipu-bd",
+        "idMysteries",
+        "kuwoyuki",
+        "yudilee",
+        "zGadli"
+      ],
+      "id": "0280d2ad55af148cebbcc23b01f76501",
+      "base_urls": [
+        "https://novelfull.com/",
+        "https://novelfull.net/",
+        "http://novelfull.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/n/novelfull.py"
+    },
+    "060850d5752549642e6f723f7b03bb85": {
+      "version": 1782642511,
+      "md5": "fab2fc97d4e24e74ec86b3ced4f6d5c5",
+      "file_path": "sources/en/f/freewebnovel.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 2.0,
+      "total_commits": 38,
+      "contributors": [
+        "CryZFix",
+        "SirGryphin",
+        "dipu-bd",
+        "idMysteries"
+      ],
+      "id": "060850d5752549642e6f723f7b03bb85",
+      "base_urls": [
+        "https://freewebnovel.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/f/freewebnovel.py"
+    },
+    "0b826eeed91f9b60eb5a7802ac9fad2d": {
+      "version": 1785434952,
+      "md5": "b2738e7cf8d73b64c886bff828ec7b15",
+      "file_path": "sources/en/w/webnovel.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 103,
+      "contributors": [
+        "dipu-bd",
+        "idMysteries",
+        "yudilee"
+      ],
+      "id": "0b826eeed91f9b60eb5a7802ac9fad2d",
+      "base_urls": [
+        "https://www.webnovel.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/w/webnovel.py"
+    },
+    "1923c3044c9bf0f77e7535bf2709bbab": {
+      "version": 1774172045,
+      "md5": "34c31e3a30c8db554030aca52f68feb9",
+      "file_path": "sources/en/s/sonicmtl.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": true,
+      "request_rate_limit": 3.0,
+      "total_commits": 6,
+      "contributors": [
+        "dipu-bd"
+      ],
+      "id": "1923c3044c9bf0f77e7535bf2709bbab",
+      "base_urls": [
+        "https://www.sonicmtl.com/",
+        "https://sonicmtl.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/s/sonicmtl.py"
+    },
+    "1cfe31cb41f5bdd6287dde4da36a442a": {
+      "version": 1784833170,
+      "md5": "dff68066132d4fd10acb30714a3c462f",
+      "file_path": "sources/en/c/chereads.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 4.0,
+      "total_commits": 14,
+      "contributors": [
+        "dipu-bd"
+      ],
+      "id": "1cfe31cb41f5bdd6287dde4da36a442a",
+      "base_urls": [
+        "https://www.chereads.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/c/chereads.py"
+    },
+    "30de658a792c6660925500d64c6b32af": {
+      "version": 1785699063,
+      "md5": "a3de8df65814699577fa3d5a970e40e0",
+      "file_path": "sources/en/n/novelphoenix.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 1,
+      "contributors": [
+        "dipu-bd"
+      ],
+      "id": "30de658a792c6660925500d64c6b32af",
+      "base_urls": [
+        "https://novelphoenix.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/n/novelphoenix.py"
+    },
+    "32623d94a44b47efc7d00c8521bb7972": {
+      "version": 1785706015,
+      "md5": "719b84667d6d2efd18f8bbff7a204e21",
+      "file_path": "sources/en/p/penguinsquad.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 1,
+      "contributors": [
+        "dipu-bd"
+      ],
+      "id": "32623d94a44b47efc7d00c8521bb7972",
+      "base_urls": [
+        "https://penguin-squad.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/p/penguinsquad.py"
+    },
+    "3959541b769a379cac11be325f583b2a": {
+      "version": 1785522804,
+      "md5": "eba80ce565f166af9367ac1ab0bcfa0c",
+      "file_path": "sources/multi/wtrlab.py",
+      "language": "multi",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": true,
+      "request_rate_limit": 1.0,
+      "total_commits": 25,
+      "contributors": [
+        "dipu-bd",
+        "zGadli"
+      ],
+      "id": "3959541b769a379cac11be325f583b2a",
+      "base_urls": [
+        "https://wtr-lab.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/multi/wtrlab.py"
+    },
+    "3d2d575996fc57d75742cfc78a8c4ae3": {
+      "version": 1785600849,
+      "md5": "565b31358099d958846844d8e6f20203",
+      "file_path": "sources/zh/69shuba.py",
+      "language": "zh",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 20.0,
+      "total_commits": 29,
+      "contributors": [
+        "Aeterno8",
+        "dipu-bd",
+        "jere344",
+        "zGadli"
+      ],
+      "id": "3d2d575996fc57d75742cfc78a8c4ae3",
+      "base_urls": [
+        "https://www.69shuba.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/zh/69shuba.py"
+    },
+    "4421d09dd09403f84372882e8ae91513": {
+      "version": 1785615708,
+      "md5": "af1201c9e3f60fb3e800cff2382b8ec2",
+      "file_path": "sources/en/d/dobytranslations.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": true,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 3,
+      "contributors": [
+        "Dark6ness",
+        "dipu-bd"
+      ],
+      "id": "4421d09dd09403f84372882e8ae91513",
+      "base_urls": [
+        "https://dobytranslations.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/d/dobytranslations.py"
+    },
+    "4f505623c330fb57ed143b033d0ca01a": {
+      "version": 1777234719,
+      "md5": "86b76bc2ec48928523b9268d6d837c9d",
+      "file_path": "sources/en/f/fenrirealm.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 7,
+      "contributors": [
+        "dipu-bd"
+      ],
+      "id": "4f505623c330fb57ed143b033d0ca01a",
+      "base_urls": [
+        "https://fenrirealm.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/f/fenrirealm.py"
+    },
+    "56aa7cc70c505f99e9a10ec7c56b689b": {
+      "version": 1784829411,
+      "md5": "2991fc4741b63f58777b11b72fa2688b",
+      "file_path": "sources/en/n/novelfire.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": true,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 18,
+      "contributors": [
+        "VibrantClouds",
+        "dipu-bd",
+        "monzir-tech"
+      ],
+      "id": "56aa7cc70c505f99e9a10ec7c56b689b",
+      "base_urls": [
+        "https://novelfire.net/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/n/novelfire.py"
+    },
+    "612bf43dcf79faea5f31b4bcef0daefe": {
+      "version": 1775148255,
+      "md5": "a48e86e1456f92577a5d34f50e3ea564",
+      "file_path": "sources/en/l/libread_com.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 2.0,
+      "total_commits": 1,
+      "contributors": [
+        "dipu-bd"
+      ],
+      "id": "612bf43dcf79faea5f31b4bcef0daefe",
+      "base_urls": [
+        "https://libread.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/l/libread_com.py"
+    },
+    "6b823650e90e6aded6791efc2cb91f31": {
+      "version": 1784833170,
+      "md5": "a126c0beb435c70191fde05fb25f4ef6",
+      "file_path": "sources/ja/syosetuorg.py",
+      "language": "ja",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 2.0,
+      "total_commits": 11,
+      "contributors": [
+        "dipu-bd"
+      ],
+      "id": "6b823650e90e6aded6791efc2cb91f31",
+      "base_urls": [
+        "https://syosetu.org/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/ja/syosetuorg.py"
+    },
+    "6ef17917ddbd5d2bbea8b18cb55d5876": {
+      "version": 1785434952,
+      "md5": "2799674e80aa5e27e5b9ac7fc23c287c",
+      "file_path": "sources/en/w/wuxiaworldcom.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 6,
+      "contributors": [
+        "dipu-bd"
+      ],
+      "id": "6ef17917ddbd5d2bbea8b18cb55d5876",
+      "base_urls": [
+        "https://www.wuxiaworld.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/w/wuxiaworldcom.py"
+    },
+    "70e5c69ad6a634604d43e2cd29e36d65": {
+      "version": 1775456139,
+      "md5": "fec9e34df1de25c056d9d169d044f2fe",
+      "file_path": "sources/zh/powanjuan.py",
+      "language": "zh",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 6,
+      "contributors": [
+        "CryZFix",
+        "dipu-bd"
+      ],
+      "id": "70e5c69ad6a634604d43e2cd29e36d65",
+      "base_urls": [
+        "https://www.powanjuan.cc/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/zh/powanjuan.py"
+    },
+    "78b48929359c98fcc390c70e1df40718": {
+      "version": 1784829411,
+      "md5": "f96771683c49e08c2c1971ee7783495a",
+      "file_path": "sources/zh/ddxsss.py",
+      "language": "zh",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 20.0,
+      "total_commits": 12,
+      "contributors": [
+        "Zokhoi",
+        "dipu-bd",
+        "zGadli"
+      ],
+      "id": "78b48929359c98fcc390c70e1df40718",
+      "base_urls": [
+        "https://www.ddxss.cc/",
+        "https://www.ddtxt8.cc/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/zh/ddxsss.py"
+    },
+    "798d96c887453defdb9709c78ba8ece0": {
+      "version": 1784829411,
+      "md5": "34e82fbd144c27268156f5ff919e7948",
+      "file_path": "sources/en/d/daotranslate.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": true,
+      "request_rate_limit": 1.1,
+      "total_commits": 24,
+      "contributors": [
+        "CryZFix",
+        "SirGryphin",
+        "dipu-bd",
+        "jere344",
+        "zGadli"
+      ],
+      "id": "798d96c887453defdb9709c78ba8ece0",
+      "base_urls": [
+        "https://daotranslate.com/",
+        "https://daotranslate.us/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/d/daotranslate.py"
+    },
+    "8fa5bb4014a0aaab31786ac2dbbc333c": {
+      "version": 1775148255,
+      "md5": "e8dfe531c893f1ebfee0a635a63e5fbd",
+      "file_path": "sources/en/b/bednovel.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 2.0,
+      "total_commits": 1,
+      "contributors": [
+        "dipu-bd"
+      ],
+      "id": "8fa5bb4014a0aaab31786ac2dbbc333c",
+      "base_urls": [
+        "https://bednovel.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/b/bednovel.py"
+    },
+    "93bff9ed386d79b0bd94389087c7d838": {
+      "version": 1775063705,
+      "md5": "58514a7ae8c1f1fd9e2dc640415f08cc",
+      "file_path": "sources/zh/xbanxia.py",
+      "language": "zh",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 25,
+      "contributors": [
+        "SirGryphin",
+        "dipu-bd",
+        "jere344",
+        "zGadli"
+      ],
+      "id": "93bff9ed386d79b0bd94389087c7d838",
+      "base_urls": [
+        "https://www.xbanxia.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/zh/xbanxia.py"
+    },
+    "948db6c03f5b64b95936291975ad0a44": {
+      "version": 1736179731,
+      "md5": "8903d73226a631aa00e4ec8f1d7b44c3",
+      "file_path": "sources/en/w/wuxiaspot.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 1.4,
+      "total_commits": 1,
+      "contributors": [
+        "dipu-bd"
+      ],
+      "id": "948db6c03f5b64b95936291975ad0a44",
+      "base_urls": [
+        "https://www.wuxiaspot.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/w/wuxiaspot.py"
+    },
+    "9561365f9a5c114f1be21c456ef9ff8e": {
+      "version": 1795636163,
+      "md5": "8c0eb64da997d5c113306ba984ac1242",
+      "file_path": "sources/zh/piaotia.py",
+      "language": "zh",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": true,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 0,
+      "contributors": [],
+      "id": "9561365f9a5c114f1be21c456ef9ff8e",
+      "base_urls": [
+        "https://www.piaotian.com/",
+        "https://www.ptwxz.com/",
+        "https://www.piaotia.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/zh/piaotia.py"
+    },
+    "98febb53ce66264b8a06f4f372c71d40": {
+      "version": 1756838180,
+      "md5": "a1e30536f141007a7fb2db5a436211cb",
+      "file_path": "sources/en/a/allnovelfull.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 9,
+      "contributors": [
+        "SirGryphin",
+        "dipu-bd",
+        "idMysteries"
+      ],
+      "id": "98febb53ce66264b8a06f4f372c71d40",
+      "base_urls": [
+        "https://novgo.net/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/a/allnovelfull.py"
+    },
+    "9c2af34c302d110c6d06fa9e7db71f11": {
+      "version": 1785699063,
+      "md5": "87c231a772e517fef4e6f42025fa630d",
+      "file_path": "sources/en/n/novelfullin.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 1,
+      "contributors": [
+        "dipu-bd"
+      ],
+      "id": "9c2af34c302d110c6d06fa9e7db71f11",
+      "base_urls": [
+        "https://www.novelfull.in/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/n/novelfullin.py"
+    },
+    "a03224c0dcce86ee958513dc4a3738e0": {
+      "version": 1785613888,
+      "md5": "01239edf0a3ec5c7878017cbae1fec0e",
+      "file_path": "sources/en/w/webnoveltranslations.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 78,
+      "contributors": [
+        "SirGryphin",
+        "dipu-bd",
+        "idMysteries",
+        "kuwoyuki",
+        "mchubby",
+        "yudilee"
+      ],
+      "id": "a03224c0dcce86ee958513dc4a3738e0",
+      "base_urls": [
+        "https://wntl.net/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/w/webnoveltranslations.py"
+    },
+    "a2b914d92f26e020ea1ad327257502df": {
+      "version": 1785613888,
+      "md5": "69f01b287cf8400fd7bbbe0aff1382f4",
+      "file_path": "sources/en/m/mvlempyr.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 1,
+      "contributors": [
+        "dipu-bd"
+      ],
+      "id": "a2b914d92f26e020ea1ad327257502df",
+      "base_urls": [
+        "https://www.mvlempyr.io/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/m/mvlempyr.py"
+    },
+    "ac58f2f9c01e3a844372f0ab4ff75244": {
+      "version": 1785613888,
+      "md5": "b6fbbdff08399457e675c8778381333e",
+      "file_path": "sources/en/f/fanmtl.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": true,
+      "request_rate_limit": 1.4,
+      "total_commits": 9,
+      "contributors": [
+        "dipu-bd",
+        "miguelmazetto"
+      ],
+      "id": "ac58f2f9c01e3a844372f0ab4ff75244",
+      "base_urls": [
+        "https://www.fanmtl.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/f/fanmtl.py"
+    },
+    "b2c77d2e9de9270e05fd80bc6fafc8f4": {
+      "version": 1664887435,
+      "md5": "3126799b18dccdcac98c7dea90359bc9",
+      "file_path": "sources/en/r/readnovelfull.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 73,
+      "contributors": [
+        "Galunid",
+        "SirGryphin",
+        "dipu-bd",
+        "idMysteries",
+        "kuwoyuki",
+        "yudilee"
+      ],
+      "id": "b2c77d2e9de9270e05fd80bc6fafc8f4",
+      "base_urls": [
+        "https://readnovelfull.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/r/readnovelfull.py"
+    },
+    "b307464543bf11b8218d23fd1a90acc1": {
+      "version": 1775063705,
+      "md5": "694e2f83ea6a39442ea79275ea4b1300",
+      "file_path": "sources/en/h/hostednovel.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 11,
+      "contributors": [
+        "dipu-bd",
+        "idMysteries",
+        "zGadli"
+      ],
+      "id": "b307464543bf11b8218d23fd1a90acc1",
+      "base_urls": [
+        "https://hostednovel.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/h/hostednovel.py"
+    },
+    "c0a3610807e73628eb7808e2fb29c820": {
+      "version": 1785613888,
+      "md5": "c906b4c10ea24e77331ee6434a0b0771",
+      "file_path": "sources/en/n/novelbuddy.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": true,
+      "has_mtl": true,
+      "request_rate_limit": 3.0,
+      "total_commits": 9,
+      "contributors": [
+        "RlmUwU",
+        "dipu-bd"
+      ],
+      "id": "c0a3610807e73628eb7808e2fb29c820",
+      "base_urls": [
+        "https://novelbuddy.me/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/n/novelbuddy.py"
+    },
+    "cbb7a70d622bdffa28b6c9c7fd6275f5": {
+      "version": 1775063705,
+      "md5": "4eed87dc4b6759d9cd2dbde395a43717",
+      "file_path": "sources/zh/ixdzs.py",
+      "language": "zh",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 9,
+      "contributors": [
+        "dipu-bd",
+        "junqili259"
+      ],
+      "id": "cbb7a70d622bdffa28b6c9c7fd6275f5",
+      "base_urls": [
+        "https://ixdzs.tw/",
+        "https://ixdzs8.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/zh/ixdzs.py"
+    },
+    "ce0d07f5437c799e095e7b3cddce6be3": {
+      "version": 1775148284,
+      "md5": "9b8dcea4de3d9a0af38bbcc5ac0dd11c",
+      "file_path": "sources/zh/novel543.py",
+      "language": "zh",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 7,
+      "contributors": [
+        "dipu-bd",
+        "jere344"
+      ],
+      "id": "ce0d07f5437c799e095e7b3cddce6be3",
+      "base_urls": [
+        "https://www.novel543.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/zh/novel543.py"
+    },
+    "d8ed056fd221ba852f089f6af8ba8082": {
+      "version": 1775456139,
+      "md5": "722775d3c5e9bb7fbe889fb9bcaed18f",
+      "file_path": "sources/en/n/novelrare.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 5,
+      "contributors": [
+        "CryZFix",
+        "dipu-bd"
+      ],
+      "id": "d8ed056fd221ba852f089f6af8ba8082",
+      "base_urls": [
+        "https://novelrare.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/n/novelrare.py"
+    },
+    "d9638d761228f9620f622cea555a1f8b": {
+      "version": 1775456139,
+      "md5": "a5924fb3ddaea028c2d98b3b35171d32",
+      "file_path": "sources/zh/trxs.py",
+      "language": "zh",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": false,
+      "request_rate_limit": 3.0,
+      "total_commits": 5,
+      "contributors": [
+        "CryZFix",
+        "dipu-bd"
+      ],
+      "id": "d9638d761228f9620f622cea555a1f8b",
+      "base_urls": [
+        "https://trxs.cc/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/zh/trxs.py"
+    },
+    "dd2266389af7f6d706b09c50d28ce4f6": {
+      "version": 1784833170,
+      "md5": "b8c6df1bb617df8fbc1255eb550f0e8a",
+      "file_path": "sources/ja/syosetu.py",
+      "language": "ja",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": true,
+      "request_rate_limit": 2.0,
+      "total_commits": 27,
+      "contributors": [
+        "TuxSH",
+        "dipu-bd",
+        "zGadli"
+      ],
+      "id": "dd2266389af7f6d706b09c50d28ce4f6",
+      "base_urls": [
+        "https://ncode.syosetu.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/ja/syosetu.py"
+    },
+    "ef87f7a0cd90061014f7b9895a89969b": {
+      "version": 1730645314,
+      "md5": "65e8c96eebd12c86d7b37ae03e0e0c56",
+      "file_path": "sources/en/w/wuxiabox.py",
+      "language": "en",
+      "has_manga": false,
+      "can_login": false,
+      "can_search": false,
+      "has_mtl": true,
+      "request_rate_limit": 1.4,
+      "total_commits": 8,
+      "contributors": [
+        "dipu-bd",
+        "jere344",
+        "watzeedzad",
+        "zerty"
+      ],
+      "id": "ef87f7a0cd90061014f7b9895a89969b",
+      "base_urls": [
+        "https://www.wuxiabox.com/"
+      ],
+      "github_url": "https://github.com/lncrawl/lightnovel-crawler/blob/dev/sources/en/w/wuxiabox.py"
+    }
+  }
+}

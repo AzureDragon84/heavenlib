@@ -1,0 +1,295 @@
+import { r as i, j as e } from "./vendor-react-DIn3f8FS.js";
+import { A as T, c as S, s as C, r as z, g as B } from "./index-CB_ymHI8.js";
+import { j as F } from "./vendor-redux-C7l8XcTz.js";
+import { E as y, s as k, g as v, S as I, J as M, T as g, F as b, B as L, C as N, i as A, L as _, K as E, M as $ } from "./vendor-antd-fitava7F.js";
+import { R } from "./ArrowLeftOutlined-D1MqTaEN.js";
+const H = ({
+  novelId: s,
+  onBack: c,
+  onSuccess: n
+}) => {
+  const [a] = y.useForm();
+  const [h, x] = i.useState(false);
+  const [d, u] = k.useMessage();
+  const p = F(T.select.isLocal);
+  const j = async t => {
+    var l;
+    var o;
+    if ((l = t.name) == null || !l.trim()) {
+      d.error("Library name is required");
+      return;
+    }
+    x(true);
+    try {
+      const {
+        data: m
+      } = await S.post("/api/library", {
+        name: t.name.trim(),
+        description: (o = t.description) == null ? undefined : o.trim(),
+        is_public: !!t.is_public
+      });
+      await S.put(`/api/library/${m.id}/novel/${s}`);
+      d.success("Novel added to library successfully");
+      n();
+    } catch (m) {
+      d.error(C(m));
+    } finally {
+      x(false);
+    }
+  };
+  return e.jsxs(e.Fragment, {
+    children: [u, e.jsxs(y, {
+      form: a,
+      size: "large",
+      layout: "vertical",
+      onFinish: j,
+      initialValues: {
+        is_public: false
+      },
+      labelCol: {
+        style: {
+          padding: 0
+        }
+      },
+      children: [e.jsx(y.Item, {
+        label: "Name",
+        name: "name",
+        rules: [{
+          required: true,
+          message: "Library name is required"
+        }],
+        children: e.jsx(v, {
+          placeholder: "My favorite novels"
+        })
+      }), e.jsx(y.Item, {
+        label: "Description",
+        name: "description",
+        children: e.jsx(v.TextArea, {
+          placeholder: "Optional description",
+          rows: 3
+        })
+      }), !p && e.jsx(y.Item, {
+        label: "Visibility",
+        name: "is_public",
+        valuePropName: "checked",
+        children: e.jsxs(I, {
+          children: [e.jsx(M, {}), e.jsx(g.Text, {
+            children: "Visible to everyone"
+          })]
+        })
+      }), e.jsx(y.Item, {
+        children: e.jsxs(b, {
+          gap: 8,
+          justify: "flex-end",
+          children: [e.jsx(L, {
+            icon: e.jsx(R, {}),
+            onClick: c,
+            children: "Back"
+          }), e.jsx(L, {
+            type: "primary",
+            htmlType: "submit",
+            loading: h,
+            children: "Create & Add"
+          })]
+        })
+      })]
+    })]
+  });
+};
+const P = ({
+  library: s,
+  onClick: c
+}) => {
+  const n = F(T.select.isLocal);
+  return e.jsx(N, {
+    hoverable: true,
+    size: "small",
+    onClick: c,
+    style: {
+      width: "100%",
+      marginBottom: 2
+    },
+    styles: {
+      body: {
+        padding: "8px 12px"
+      }
+    },
+    children: e.jsxs(b, {
+      gap: 12,
+      align: "flex-start",
+      children: [e.jsx(z, {
+        style: {
+          color: s.is_public ? "#0f0" : "#39f",
+          fontSize: 16,
+          marginTop: 2
+        }
+      }), e.jsxs(b, {
+        vertical: true,
+        style: {
+          flex: 1,
+          minWidth: 0
+        },
+        children: [e.jsxs(b, {
+          wrap: true,
+          gap: 8,
+          align: "center",
+          justify: "space-between",
+          children: [e.jsx(g.Text, {
+            strong: true,
+            children: s.name
+          }), n ? null : s.is_public ? e.jsx(A, {
+            color: "green",
+            children: "Public"
+          }) : e.jsx(A, {
+            color: "blue",
+            children: "Private"
+          })]
+        }), s.description && e.jsx(g.Text, {
+          type: "secondary",
+          ellipsis: true,
+          style: {
+            fontSize: 12
+          },
+          children: s.description
+        })]
+      })]
+    })
+  });
+};
+const q = ({
+  novelId: s,
+  onCreateNew: c,
+  onSuccess: n
+}) => {
+  const a = T.select.user(B.getState());
+  const [h, x] = k.useMessage();
+  const [d, u] = i.useState(false);
+  const [p, j] = i.useState();
+  const [t, l] = i.useState([]);
+  const [o, m] = i.useState("");
+  i.useEffect(() => {
+    if (a != null && a.id) {
+      u(true);
+      S.get("/api/library/my/list").then(r => l(r.data)).catch(r => j(C(r))).finally(() => u(false));
+    } else {
+      l([]);
+    }
+  }, [a == null ? undefined : a.id]);
+  const f = i.useMemo(() => o ? t.filter(r => r.name.toLowerCase().includes(o.toLowerCase())) : t, [t, o]);
+  const w = async r => {
+    u(true);
+    try {
+      await S.put(`/api/library/${r}/novel/${s}`);
+      h.success("Added to library");
+      n();
+    } catch (V) {
+      h.error(C(V));
+    } finally {
+      u(false);
+    }
+  };
+  return e.jsxs(e.Fragment, {
+    children: [x, e.jsxs(I, {
+      vertical: true,
+      size: "small",
+      style: {
+        width: "100%"
+      },
+      children: [e.jsx(v.Search, {
+        allowClear: true,
+        size: "large",
+        value: o,
+        onChange: r => m(r.target.value),
+        placeholder: "Search libraries..."
+      }), e.jsx(g.Text, {
+        children: "Pick a library to add the novel to:"
+      }), e.jsx(_, {
+        size: "small",
+        loading: d,
+        dataSource: f,
+        locale: {
+          emptyText: p ? e.jsxs(e.Fragment, {
+            children: [e.jsx(g.Text, {
+              type: "danger",
+              children: "Failed to load libraries."
+            }), e.jsx("br", {}), p]
+          }) : e.jsx(e.Fragment, {
+            children: "No libraries found"
+          })
+        },
+        style: {
+          maxHeight: 300,
+          overflowY: "auto"
+        },
+        renderItem: r => e.jsx(P, {
+          library: r,
+          onClick: () => w(r.id)
+        })
+      }), e.jsx(L, {
+        block: true,
+        icon: e.jsx(E, {}),
+        onClick: c,
+        type: "dashed",
+        size: "large",
+        children: "Create New Library"
+      })]
+    })]
+  });
+};
+const Y = ({
+  novelId: s,
+  open: c,
+  onClose: n,
+  buttonText: a = "Add to Library",
+  buttonType: h = "default",
+  size: x = "middle",
+  trigger: d
+}) => {
+  const [u, p] = i.useState(false);
+  const [j, t] = i.useState("selection");
+  const l = c !== undefined;
+  const o = l ? c : u;
+  const m = () => {
+    if (!l) {
+      p(true);
+    }
+  };
+  const f = () => {
+    t("selection");
+    if (l) {
+      if (n != null) {
+        n();
+      }
+    } else {
+      p(false);
+    }
+  };
+  const w = i.isValidElement(d) ? i.cloneElement(d, {
+    onClick: m
+  }) : l ? null : e.jsx(L, {
+    icon: e.jsx(E, {}),
+    type: h,
+    size: x,
+    onClick: m,
+    children: a
+  });
+  return e.jsxs(e.Fragment, {
+    children: [w, e.jsx($, {
+      title: "Add to Library",
+      open: o,
+      footer: null,
+      onCancel: f,
+      destroyOnHidden: true,
+      children: j === "selection" ? e.jsx(q, {
+        novelId: s,
+        onCreateNew: () => t("create"),
+        onSuccess: f
+      }) : e.jsx(H, {
+        novelId: s,
+        onSuccess: f,
+        onBack: () => t("selection")
+      })
+    })]
+  });
+};
+export { Y as A };

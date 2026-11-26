@@ -1,0 +1,31 @@
+# Root project ignores for heavenlib
+# Generated crawler artifacts (epub/json/txt zips) — not source
+artifacts/
+# Root-level logs and pid files from crawls / tunnels
+*.pid
+logs-extract.log
+
+# Virtual environments (defensive; lncrawl's own venv is inside lightnovel-crawler/)
+.venv/
+venv*/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Egg-info at root (if ever built here)
+*.egg-info/
+
+# ---- lightnovel-crawler/ as a plain folder (no nested .git) ----
+# Exclude its venv, cache, logs, egg-info, and lockfile; keep source + settings.
+lightnovel-crawler/.venv/
+lightnovel-crawler/.ruff_cache/
+lightnovel-crawler/logs/
+lightnovel-crawler/*.egg-info/
+lightnovel-crawler/uv.lock
+# Keep .vscode/settings.json and .claude/settings.json; exclude the rest.
+lightnovel-crawler/.vscode/**
+!lightnovel-crawler/.vscode/settings.json
+lightnovel-crawler/.claude/**
+!lightnovel-crawler/.claude/settings.json
